@@ -1,6 +1,8 @@
 # Christmas Winter Wonderland 3D
 
-A live, real-time interactive 3D Christmas alpine village built with **Ursina** (`Panda3D` + custom GLSL 1.20 lighting & planar reflection shaders) that launches directly into a resizable `1280 x 720` window from VS Code.
+**Live Web Demo (Vercel):** https://christmas-winter-wonderland.vercel.app
+
+A live, real-time interactive 3D Christmas alpine village built with **Ursina** (`Panda3D` + custom GLSL 1.20 lighting & planar reflection shaders) for desktop and **Three.js (WebGL)** for the web.
 
 ## Features
 - **Hero Christmas Tree & Gift Boxes:** Snow-dusted scalloped pine tiers, 150+ twinkling spiral fairy lights, glossy red/gold/silver/sapphire ornaments, a rotating 3D golden star topper, and stacked wrapped gift boxes with 3D bows.
@@ -39,3 +41,4 @@ python3 main.py
 - `scene_builder.py` — Procedural 3D builders & in-memory textures for the village, tree, gifts, cottages, pond, bridge, forest, and mountains
 - `effects.py` — GLSL 1.20 multi-light winter shaders, planar pond reflection manager, falling snow, twinkling fairy lights, and chimney smoke
 - `requirements.txt` — Lightweight Python dependencies
+- `web/` — Three.js + Vite WebGL version deployed to Vercel
