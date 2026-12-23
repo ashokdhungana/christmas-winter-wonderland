@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Christmas Winter Wonderland 3D</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="scene-canvas"></canvas>
+
+    <div id="hud" class="hud">
+      <div class="hud-header">
+        <div>
+          <h1 class="hud-title">Christmas Winter Wonderland 3D</h1>
+          <p class="hud-subtitle" id="mode-label">Mode: Auto-Cinematic Orbit</p>
+        </div>
+        <div class="hud-actions">
+          <button id="btn-mode" type="button" title="Toggle Auto / Free Explore (F)">Explore (F)</button>
+          <button id="btn-pause" type="button" title="Pause / Resume Orbit (Space)">Pause (Space)</button>
+          <button id="btn-reset" type="button" title="Reset Hero View (R)">Reset (R)</button>
+          <button id="btn-hide" type="button" title="Hide HUD (H)">Hide (H)</button>
+        </div>
+      </div>
+
+      <div class="hud-controls">
+        <span><kbd>Space</kbd> Pause/Resume</span>
+        <span><kbd>F</kbd> Auto / Free Explore</span>
+        <span><kbd>WASD</kbd> + <kbd>Q/E</kbd> Move (Free)</span>
+        <span><kbd>Drag</kbd> Look / Orbit</span>
+        <span><kbd>Scroll</kbd> Zoom</span>
+        <span><kbd>R</kbd> Reset View</span>
+        <span><kbd>H</kbd> Toggle HUD</span>
+      </div>
+    </div>
+
+    <button id="hud-show-btn" class="hud-show-btn hidden" type="button">Show HUD (H)</button>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
